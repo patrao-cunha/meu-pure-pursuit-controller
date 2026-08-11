@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="2">
+    <name>pure_pursuit_controller</name>
+    <version>1.0.0</version>
+    <description>Curvature-AwarePure Pursuit Controller </description>
+    <maintainer email="afonso.carvalho@isr.uc.pt">Todd Tang</maintainer>
+    <license>BSD-3-Clause</license>
+    <author email="afonso.carvalho@isr.uc.pt">Todd Tang</author>
+    <buildtool_depend>catkin</buildtool_depend>
+    <build_depend>roslaunch</build_depend>
+    <build_depend>rospy</build_depend>
+    <build_depend>actionlib</build_depend>
+    <build_depend>actionlib_msgs</build_depend>
+    <build_export_depend>rospy</build_export_depend>
+    <exec_depend>rospy</exec_depend>
+    <exec_depend>actionlib</exec_depend>
+    <exec_depend>actionlib_msgs</exec_depend>
+    <depend>roscpp</depend>
+    <depend>geometry_msgs</depend>
+    <depend>visualization_msgs</depend>
+    <depend>nav_msgs</depend>
+    <depend>tf</depend>
+
+</package>

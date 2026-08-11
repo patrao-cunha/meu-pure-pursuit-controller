@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<launch>
+    <rosparam command="load" file="$(find pure_pursuit_controller)/config/pure_pursuit_controller.yaml" />
+
+    <node pkg="pure_pursuit_controller" type="PurePursuitControllerNode" 
+          name="pure_pursuit_controller" respawn="false" output="screen" />
+
+    <node pkg="pure_pursuit_controller" type="show_trajectory.py"
+          name="show_trajectory" respawn="false" output="log" />
+
+    <node pkg="pure_pursuit_controller" type="path_bridge.py"
+          name="path_bridge" respawn="false" output="screen" />
+
+    <node pkg="global_planner" type="planner" name="global_planner" output="screen">
+        <param name="planner/use_dijkstra" value="true" />
+        <param name="planner/use_grid_path" value="false" />
+        <param name="allow_unknown" value="true" />
+        <remap from="~goal" to="/move_base_simple/goal" />
+    </node>
+</launch>
